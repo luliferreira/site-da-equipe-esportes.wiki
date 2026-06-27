@@ -2,6 +2,9 @@
 * [Página Inicial](https://github.com/luliferreira/site-da-equipe-esportes/wiki)
 * [Guia de Execução Local](https://github.com/luliferreira/site-da-equipe-esportes/wiki/Guia-de-Execu%C3%A7%C3%A3o-Local)
 
+### Organização e Governança
+* [Controle de Fluxo e Papéis](https://github.com/luliferreira/site-da-equipe-esportes/wiki/Organiza%C3%A7%C3%A3o-da-Equipe-e-Fluxo-de-Trabalho)
+
 ### Modalidades Esportivas
 * [Basquete](https://github.com/luliferreira/site-da-equipe-esportes/wiki/M%C3%B3dulos-e-P%C3%A1ginas-do-Site#basquete)
 * [Futebol](https://github.com/luliferreira/site-da-equipe-esportes/wiki/M%C3%B3dulos-e-P%C3%A1ginas-do-Site#futebol)
