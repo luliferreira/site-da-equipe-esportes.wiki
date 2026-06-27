@@ -1,4 +1,4 @@
-Bem-vindo à documentação oficial do projeto Esportes. Este site foi desenvolvido de forma colaborativa como parte das atividades do Instituto J&F, reunindo informações e páginas exclusivas sobre diferentes modalidades esportivas.
+Bem-vindo à documentação oficial do projeto Esportes. Este site foi desenvolvido de forma colaborativa, reunindo informações e páginas exclusivas sobre diferentes modalidades esportivas.
 
 ## Integrantes da Equipe
 * Gustavo Azenha Da Silva
